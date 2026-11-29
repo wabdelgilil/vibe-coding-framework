@@ -7,7 +7,7 @@ Establish complete engineering governance, deterministic tooling, living documen
 
 ## Mandatory Standards
 1. **Stage A — Fast Turn-1 Alignment (Before Detailed Scaffolding):**
-   - Push back objectively on any risky architectural/security assumptions ([objectivity_and_constructive_challenge.md](../01_anti_shortcuts/objectivity_and_constructive_challenge.md)).
+   - Push back objectively on any risky architectural/security assumptions and surface any conflicts with pre-existing global/repo agent rules ([objectivity_and_constructive_challenge.md](../01_anti_shortcuts/objectivity_and_constructive_challenge.md)).
    - Clarify unresolved stack, database, auth/tenancy, and non-functional choices with the user.
    - Propose the dependency-ordered initiative roadmap (`P0` → `P1` → `P2`) and obtain stack/plan sign-off **before** generating granular per-phase files (avoids premature file churn and rework).
 2. **Stage B — Compile Tier-0 Rules & Core Governance (Once Stack Is Confirmed):**

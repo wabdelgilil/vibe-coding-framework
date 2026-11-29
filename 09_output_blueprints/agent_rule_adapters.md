@@ -35,7 +35,7 @@ Compile a lean, always-in-context Tier-0 rules file (strictly **≤ 90 lines / ~
 
 ## Action Boundaries (3-Zone Matrix)
 - **Always:** Run native lint/type/test gates, use relative links, update `ACTIVE_CONTEXT.md` and living docs.
-- **Ask First:** Add third-party dependencies, alter DB schemas/migrations, or change architecture/pricing logic.
+- **Ask First:** Add third-party dependencies, alter DB schemas/migrations, change architecture/pricing logic, or resolve any conflict between pre-existing global/tool rules and this framework.
 - **Never:** Touch production data/secrets directly, delete failing tests, or commit unverified code.
 
 ## On-Demand Trigger Routing Table

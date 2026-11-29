@@ -7,6 +7,7 @@ Onboard an existing (legacy or active) codebase safely without breaking producti
 
 ## Mandatory Standards
 1. **Stage 1 — Non-Destructive Baseline Setup:**
+   - Check for pre-existing global/repo agent rules and confirm precedence with the user if any rule conflicts with this framework (`ANTI-01`).
    - Install Tier-0 rules ([agent_rule_adapters.md](../09_output_blueprints/agent_rule_adapters.md)) and `project_management/` (`MASTER_PLAN.md`, `COMPLETED_WORK.md`, `TECH_DEBT_REGISTER.md`, `plans/`, `archive/`).
    - Reverse-document current reality into baseline `SRS.md` and `ARCHITECTURE.md` without modifying application logic.
 2. **Stage 2 — Evidence-Based Diagnostic Audit (Applicability & Quantitative Scoring):**

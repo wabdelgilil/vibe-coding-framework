@@ -17,7 +17,7 @@
 
 ## Action Boundaries (3-Zone Matrix)
 - **Always:** Run link/budget/anatomy checks, use relative links, update `ACTIVE_CONTEXT.md` and living docs.
-- **Ask First:** Add runtime dependencies/scripts, break Pillar taxonomy, or alter core framework principles.
+- **Ask First:** Add runtime dependencies/scripts, break Pillar taxonomy, alter core framework principles, or resolve any conflict between pre-existing global/tool rules and this framework.
 - **Never:** Commit secrets or local `file:///` paths, exceed router (35) or leaf (120) line caps, or flatter uncritically.
 
 ## On-Demand Trigger Routing Table
