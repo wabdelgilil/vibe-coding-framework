@@ -49,7 +49,26 @@ Sync this repository's governance setup with the latest version of https://githu
 4. Verify zero broken relative links and summarize the exact upgrades applied.
 ```
 
+### 4. إعداد الـ Harness العام (اكتشاف تلقائي مع بوابة موافقة لكل المشاريع)
+
+بدلاً من نسخ ولصق البرومبت يدوياً في كل مشروع جديد، يمكنك إضافة قاعدة عامة في إعدادات الأداة نفسها (`~/.claude/CLAUDE.md` في Claude Code، أو التعليمات العامة في Antigravity، أو قواعد المستخدم في Cursor). سيتعرف الـ Agent تلقائياً على غياب الإطار ويسألك قبل البدء:
+
+```text
+When working in any project workspace:
+1. Check if the project root contains `AGENTS.md` (or governance rules).
+2. If missing and the user requests building or modifying a project/feature, ask once before writing code:
+   "⚠️ This project does not have the Engineering Governance Framework initialized. Would you like to adopt it from https://github.com/wabdelgilil/vibe-coding-framework?"
+3. If confirmed, compile a Tier-0 rules file (<= 90 lines) and scaffold `project_management/ACTIVE_CONTEXT.md`. If declined or for quick ad-hoc queries, proceed normally.
+```
+
+> [!CAUTION]
+> **المحاذير والمخاطر الهندسية:**
+> - **المشاريع المشتركة والفرق:** تجنب رفع ملفات الحوكمة إلى مستودعات الفرق أو المشاريع مفتوحة المصدر بدون اتفاق مسبق مع الفريق.
+> - **المهام والاسكريبتات السريعة:** احرص على أن تكون القاعدة مشروطة بموافقتك حتى لا يقاطعك الـ Agent عند تجربة فكرة سريعة أو تعديل سطر واحد.
+> - الدليل الكامل والبرومبت الموسع: [QUICK_START_PROMPTS.md](QUICK_START_PROMPTS.md).
+
 *(لبرومبت مراجعة الـ Pull Requests والميزات، راجع [QUICK_START_PROMPTS.md](QUICK_START_PROMPTS.md)).*
+
 
 ---
 

@@ -49,7 +49,26 @@ Sync this repository's governance setup with the latest version of https://githu
 4. Verify zero broken relative links and summarize the exact upgrades applied.
 ```
 
+### 4. Global Harness Setup (Prompt Gate for Every New Project)
+
+Want your agent to automatically offer to bootstrap any new project without manually copying prompts every time? Add this rule to your global agent config (`~/.claude/CLAUDE.md`, Antigravity User Rules, or Cursor User Rules):
+
+```text
+When working in any project workspace:
+1. Check if the project root contains `AGENTS.md` (or governance rules).
+2. If missing and the user requests building or modifying a project/feature, ask once before writing code:
+   "⚠️ This project does not have the Engineering Governance Framework initialized. Would you like to adopt it from https://github.com/wabdelgilil/vibe-coding-framework?"
+3. If confirmed, compile a Tier-0 rules file (<= 90 lines) and scaffold `project_management/ACTIVE_CONTEXT.md`. If declined or for quick ad-hoc queries, proceed normally.
+```
+
+> [!CAUTION]
+> **Trade-offs & Warnings:**
+> - **Shared Repositories:** Never commit governance files to team or upstream open-source repositories without team consensus.
+> - **Ad-Hoc Scripts:** Keep the prompt gate conditional so the agent doesn't interrupt exploratory questions or quick one-liners.
+> - Detailed instructions and full prompt: [QUICK_START_PROMPTS.md](QUICK_START_PROMPTS.md).
+
 *(Need a PR / feature adversarial review prompt? See [QUICK_START_PROMPTS.md](QUICK_START_PROMPTS.md).)*
+
 
 ---
 

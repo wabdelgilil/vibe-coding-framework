@@ -54,3 +54,30 @@ Sync this repository's governance setup with the latest version of https://githu
 3. STRICTLY PRESERVE all existing project-specific `Standing User Preferences`, `docs/memory/` entries, `SRS.md`, `ADRs`, `MASTER_PLAN.md`, and active plans—never overwrite custom content or touch application source code.
 4. Verify zero broken relative links and summarize the exact upgrades applied.
 ```
+
+---
+
+## 5. Global Harness Auto-Prompt (Claude Code, Antigravity, Cursor)
+
+Add this rule to your global AI agent configuration (such as `~/.claude/CLAUDE.md`, Antigravity Global User Rules, or Cursor User Rules). The agent will automatically detect when any project lacks governance and prompt you before coding, eliminating manual prompt copying:
+
+```text
+When working in any project workspace:
+1. Detect whether the project root contains an engineering governance kernel (`AGENTS.md`, `CLAUDE.md`, `GEMINI.md`, or `.cursor/rules/governance.mdc`).
+2. If absent and the user requests creating, refactoring, or building a feature/project:
+   - Do NOT silently modify files or inject unrequested configurations.
+   - Ask the user once before writing code:
+     "⚠️ This project does not have the Engineering Governance Framework (AGENTS.md) initialized. Would you like to adopt it (Greenfield Bootstrap or Brownfield Audit) from https://github.com/wabdelgilil/vibe-coding-framework?"
+3. If the user confirms:
+   - Follow `08_adoption_and_onboarding/greenfield_bootstrap.md` (for new projects) or `08_adoption_and_onboarding/brownfield_three_stage_audit.md` (for existing codebases).
+   - Compile one primary Tier-0 rules file (<= 90 lines) and initialize `project_management/ACTIVE_CONTEXT.md`.
+4. If the user declines or is performing a quick one-off script / exploratory question:
+   - Proceed normally without asking again during this session.
+```
+
+> [!WARNING]
+> **Trade-offs & Risks:**
+> - **Noise on Quick Tasks:** On scratch experiments or one-line bug fixes, the prompt gate can feel repetitive if triggered unnecessarily. Ensure step 4 is strictly respected.
+> - **External / Shared Repositories:** Never auto-commit governance files to open-source forks or team repositories without consensus.
+> - **Token Budget:** Global instructions consume ~40 tokens across every request in all projects.
+
